@@ -1,0 +1,8 @@
+services:
+  # Envoy proxy for gRPC-Web support
+  envoy:
+    image: envoyproxy/envoy:v1.33-latest
+    ports:
+      - '8080:8080'
+    volumes:
+      - ./envoy.yaml:/etc/envoy/envoy.yaml # Mount envoy.yaml into the container
